@@ -153,7 +153,8 @@
 
 // *************** LED2812 ************************
 #define USE_LED_STRIP
-#define WS2811_PIN                      PA8
+//#define WS2811_PIN                      PA8
+#define WS2811_PIN                      PB10
 
 // ***************  OTHERS *************************
 #define DEFAULT_FEATURES        (FEATURE_TX_PROF_SEL | FEATURE_OSD | FEATURE_CURRENT_METER | FEATURE_VBAT | FEATURE_TELEMETRY | FEATURE_BLACKBOX | FEATURE_AIRMODE)
